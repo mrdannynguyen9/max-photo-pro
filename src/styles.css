@@ -10,6 +10,12 @@
   --line: rgba(255, 255, 255, 0.08);
   --safe-top: env(safe-area-inset-top, 0px);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
+  /*
+   * Gap under the bottom controls. iOS reserves ~34px for the home bar, which
+   * wastes space on a photo editor; let the controls sit partly in that zone
+   * (as photo apps do), keeping ~16px clear of the bar itself.
+   */
+  --bottom-gap: max(6px, calc(env(safe-area-inset-bottom, 0px) - 18px));
   color-scheme: dark;
 }
 
@@ -223,7 +229,7 @@ button:disabled {
   flex-wrap: wrap;
   justify-content: center;
   gap: 10px 4px;
-  padding: 12px 8px calc(12px + var(--safe-bottom));
+  padding: 12px 8px var(--bottom-gap);
   background: var(--panel);
 }
 .tool-btn {
@@ -287,7 +293,7 @@ button:disabled {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 2px 8px calc(4px + var(--safe-bottom));
+  padding: 2px 8px var(--bottom-gap);
   border-top: 1px solid var(--line);
 }
 .panel-title {
