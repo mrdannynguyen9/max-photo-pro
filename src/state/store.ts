@@ -22,6 +22,8 @@ export type ToolId =
   | 'brighten'
   | 'lips'
   | 'blur'
+  | 'background'
+  | 'passport'
 
 interface Snapshot {
   pixels: ImageData

@@ -5,7 +5,7 @@ import { getProcessor, snapshotCanvas } from '@/engine/gl'
 import { createCanvas, ctx2d, releaseCanvas, scaleToFit } from '@/engine/image'
 import { doc, useEditor } from '@/state/store'
 import { PanelFooter } from '../PanelFooter'
-import { Slider } from '../Slider'
+import { AngleSlider } from '../AngleSlider'
 
 interface Transform {
   rot: number // quarter turns, 0..3 (counter-clockwise)
@@ -297,10 +297,13 @@ export function CropTool() {
           <button className="icon-btn small" onClick={() => setT({ ...t, flipV: !t.flipV })} aria-label="Flip vertical">
             <FlipVertical2 size={20} />
           </button>
-          <Slider label="Straighten" value={t.angle} min={-45} max={45} bipolar onChange={(angle) => setT({ ...t, angle })} />
+          <span className="spacer-flex" />
           <button className="icon-btn small" onClick={reset} aria-label="Reset crop">
             <RotateCcw size={18} />
           </button>
+        </div>
+        <div className="panel-row">
+          <AngleSlider label="Straighten" value={t.angle} max={45} onChange={(angle) => setT({ ...t, angle })} />
         </div>
         <div className="chips">
           {ASPECTS.map((a, i) => (

@@ -6,6 +6,8 @@ import {
   Eye,
   Hand,
   Heart,
+  IdCard,
+  PaintBucket,
   SlidersHorizontal,
   Smile,
   Sparkles,
@@ -26,6 +28,8 @@ export const TOOLS: { id: ToolId; label: string; icon: LucideIcon }[] = [
   { id: 'brighten', label: 'Brighten', icon: Sun },
   { id: 'lips', label: 'Lips', icon: Heart },
   { id: 'blur', label: 'Blur', icon: Droplets },
+  { id: 'background', label: 'Backdrop', icon: PaintBucket },
+  { id: 'passport', label: 'Passport', icon: IdCard },
 ]
 
 export function ToolBar() {

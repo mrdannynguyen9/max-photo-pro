@@ -7,10 +7,12 @@ import { ToolBar } from './ToolBar'
 import { TopBar } from './TopBar'
 import { Viewport } from './Viewport'
 import { AdjustPanel } from './panels/AdjustPanel'
+import { BackgroundPanel } from './panels/BackgroundPanel'
 import { BrushPanel } from './panels/BrushPanel'
 import { CropTool } from './panels/CropTool'
 import { EyesPanel } from './panels/EyesPanel'
 import { FilterPanel } from './panels/FilterPanel'
+import { PassportTool } from './panels/PassportTool'
 import { HealPanel } from './panels/HealPanel'
 import { ReshapePanel } from './panels/ReshapePanel'
 
@@ -49,7 +51,10 @@ export function Editor() {
         return <ReshapePanel />
       case 'eyes':
         return <EyesPanel />
+      case 'background':
+        return <BackgroundPanel />
       case 'crop':
+      case 'passport':
         return null
       default:
         return <BrushPanel key={tool} id={tool} />
@@ -61,6 +66,8 @@ export function Editor() {
       <TopBar onSave={save} />
       {tool === 'crop' ? (
         <CropTool />
+      ) : tool === 'passport' ? (
+        <PassportTool />
       ) : (
         <>
           <Viewport />

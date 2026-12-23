@@ -18,6 +18,8 @@ browser. Photos never leave the device. Built for iPhone Safari.
 | Brighten | Paint over eyes / dark areas |
 | Lips | Lips found automatically (or tap them), 6 shades, brush / eraser to refine |
 | Blur | Paint background blur |
+| Backdrop | Background found automatically (plain/simple backgrounds) and replaced with white, a preset colour or any colour. Tap an area to remove it, Remove / Keep brushes for edges |
+| Passport | Exact-size passport photos: Vietnam (4×6 cm, 3×4 cm), Australia (35×45, 40×50 mm), USA (2×2 in). Move/zoom the photo in the frame with head-size guides, then save a 10×15 cm (4×6 in) print sheet, an A4/Letter PDF, or a single digital photo. Every print has a 50 mm check ruler; print at 100% |
 
 Every brush tool has a size slider, strength slider, eraser and per-stroke undo.
 Two fingers pinch-zoom/pan the photo, and holding the compare button shows the
